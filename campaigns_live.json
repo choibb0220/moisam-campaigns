@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26 09:39 KST",
-  "source_count": 29,
+  "updated_at": "2026-12-26 13:25 KST",
+  "source_count": 30,
   "blog_source_count": 20,
-  "web_source_count": 9,
-  "total_items": 406,
+  "web_source_count": 10,
+  "total_items": 411,
   "source_counts": {
     "더먹자": 48,
     "플레이뷰": 43,
     "키플랫": 42,
     "두루컴퍼니": 36,
     "올바른체험단": 32,
-    "미블": 30,
+    "미블": 29,
     "모두의체험단": 24,
+    "웨이워즈": 21,
     "링블": 20,
-    "웨이워즈": 20,
     "다르다체험단": 17,
     "리뷰천국": 16,
     "스토리앤미디어": 14,
@@ -22,6 +22,7 @@
     "리뷰어스": 9,
     "지오체험단": 8,
     "브리비": 6,
+    "다나와체험단": 5,
     "블랙바나나": 4,
     "펜션다나와": 4,
     "베이비템": 4,
@@ -38,7 +39,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1785520448",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -53,7 +54,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1785520515",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [
@@ -68,7 +69,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1785520546",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [
@@ -83,7 +84,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1786503604",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [],
@@ -96,7 +97,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1786503665",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [
@@ -111,7 +112,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1787223975",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [],
@@ -124,7 +125,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1787304104",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [
@@ -139,7 +140,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1787305070",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [
@@ -154,7 +155,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1793068238",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-187",
       "tags": [],
@@ -167,7 +168,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1795152050",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-9",
       "tags": [
@@ -180,7 +181,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1795355321",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -193,7 +194,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1795778620",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-4",
       "tags": [
@@ -208,7 +209,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1795874908",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -222,7 +223,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796368545",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-10",
       "tags": [
@@ -235,7 +236,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796699197",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-10",
       "tags": [
@@ -248,7 +249,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796779118",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-11",
       "tags": [
@@ -263,7 +264,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796938746",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-12",
       "tags": [
@@ -279,7 +280,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796939235",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -292,7 +293,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796939536",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -305,7 +306,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796939588",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -318,7 +319,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1796939644",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -331,7 +332,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797225583",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -344,7 +345,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797267022",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -359,7 +360,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797304939",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -374,7 +375,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797305582",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -389,7 +390,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797305886",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -404,7 +405,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797306231",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -417,7 +418,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797306434",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -432,7 +433,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797307572",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -445,7 +446,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797307739",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -460,7 +461,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797472733",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -475,7 +476,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797307944",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -490,7 +491,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1798035488",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-11",
       "tags": [
@@ -503,7 +504,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797570229",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -514,11 +515,37 @@
       ]
     },
     {
+      "title": "블로그 [부산/남천]단아한에스테틱 18만원 상당 웨딩관리(뒤태드레스라인 정리+얼굴윤각) D-Day 4 신청 13 / 모집 2 방문형",
+      "source": "키플랫",
+      "source_type": "웹 체험단",
+      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417605",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-4",
+      "tags": [],
+      "regions": [
+        "부산"
+      ]
+    },
+    {
+      "title": "블로그 [배송형]나날 바쿠치올 PDRN 앰플 1개(미백주름개선화장품) NANAL 나날 바쿠치올 PDRN 앰플 1개(미백주름개선화장품)*** D-Day 2 신청 13 / 모집 10 배송형",
+      "source": "키플랫",
+      "source_type": "웹 체험단",
+      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797944103",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-2",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
       "title": "블로그 [서울/강남]청담한식 뷔페 뷔페 식사권 제공(최대 4인까지 제공) D-Day 4 신청 12 / 모집 5 방문형",
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417602",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-4",
       "tags": [
@@ -530,37 +557,11 @@
       ]
     },
     {
-      "title": "블로그 [부산/남천]단아한에스테틱 18만원 상당 웨딩관리(뒤태드레스라인 정리+얼굴윤각) D-Day 4 신청 12 / 모집 2 방문형",
-      "source": "키플랫",
-      "source_type": "웹 체험단",
-      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417605",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-4",
-      "tags": [],
-      "regions": [
-        "부산"
-      ]
-    },
-    {
-      "title": "블로그 [배송형]나날 바쿠치올 PDRN 앰플 1개(미백주름개선화장품) NANAL 나날 바쿠치올 PDRN 앰플 1개(미백주름개선화장품)*** D-Day 2 신청 12 / 모집 10 배송형",
-      "source": "키플랫",
-      "source_type": "웹 체험단",
-      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797944103",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-2",
-      "tags": [
-        "제품/배송형"
-      ],
-      "regions": []
-    },
-    {
       "title": "블로그 [부산/전포]유부공작소 전포점 (포장) 토핑8종유부+육회 들기름갓소바+쉬림프 투움바 우동+음료 (포장 체험만 가능) D-Day 4 신청 11 / 모집 3 방문형",
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417600",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-4",
       "tags": [],
@@ -569,11 +570,24 @@
       ]
     },
     {
-      "title": "블로그 [서울/성동구]여드름 압출·맞춤 피부관리 체험 1:1 맞춤 피부관리 1회 제공(15만 원 상당) D-Day 2 신청 8 / 모집 4 방문형",
+      "title": "블로그 [인천/학익]엘림통증체형관리센터 2시간 코스 (통증관리 + 체형관리 마사지) D-Day 4 신청 7 / 모집 2 방문형",
+      "source": "키플랫",
+      "source_type": "웹 체험단",
+      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417601",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-4",
+      "tags": [],
+      "regions": [
+        "인천"
+      ]
+    },
+    {
+      "title": "블로그 [서울/성동구]여드름 압출·맞춤 피부관리 체험 1:1 맞춤 피부관리 1회 제공(15만 원 상당) D-Day 2 신청 7 / 모집 4 방문형",
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797486824",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -586,7 +600,7 @@
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797582169",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -597,24 +611,11 @@
       ]
     },
     {
-      "title": "블로그 [인천/학익]엘림통증체형관리센터 2시간 코스 (통증관리 + 체형관리 마사지) D-Day 4 신청 6 / 모집 2 방문형",
-      "source": "키플랫",
-      "source_type": "웹 체험단",
-      "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797417601",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-4",
-      "tags": [],
-      "regions": [
-        "인천"
-      ]
-    },
-    {
       "title": "블로그 [서울/선릉]속눈썹 펌 펌 & 볼륨연장 D-Day 2 신청 6 / 모집 3 방문형",
       "source": "키플랫",
       "source_type": "웹 체험단",
       "url": "https://www.keyplat.net/review_campaign.php?cp_id=1797650465",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -623,115 +624,11 @@
       ]
     },
     {
-      "title": "블로그 [천혜복] 천혜복 간장게장/전복장/새우장/전복환 고급 레스토랑에서 즐기던 프리미엄 수산물 요리를 가정에서도 간편하게 즐길 수 있도록 제품을 개발하고 있으며, 맛과 품질, 편리함을 동시에 추구합니다. D-Day",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1798082375",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "블로그 [천혜복] 천혜복 간장게장/전복장/새우장/전복환 고급 레스토랑에서 즐기던 프리미엄 수산물 요리를 가정에서도 간편하게 즐길 수 있도록 제품을 개발하고 있으며, 맛과 품질, 편리함을 동시에 추구합니다. D-Day",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1798074089",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "블로그 [누아벨] 누아벨 듀얼 버블 세럼 토너 수분 보호를 위한 엑토인과 피부 컨디션 케어를 고려한 수삼 유래 엑소좀을 담은 버블 세럼 토너 입니다. 버블 세럼층과 에센스 토너층을 흔들어 섞고 펌핑하면 미세 거품이 ",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797995926",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [황금옥] 미미붕어빵 반죽 밀키트 + 붕어빵팬 2구/4구 세트 포장마차에 30년 납품하던 반죽 그대로, 기름칠 없이 붓고 굽기만 하면 집에서 완성되는 붕어빵 밀키트입니다. D-Day 11 신청 32 / 모",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797845630",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-11",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [실비노] 조이녹스 와인 칠링백 + EVA 보냉가방 세트 냉동실에 얼린 칠링백을 와인에 꽂고 EVA 보냉가방에 담아 휴대하면 4~6시간 이상 시원함이 유지되어, 송년·신년 모임이나 BYOB(Bring Yo",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384908",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [천우당] 오르메가 식물성 오메가-3 연질캡슐 국내산 들깨를 저온압착 공법으로 짠 고품질 생들기름 유래 식물성 오메가-3와 비타민 A, D, E를 담은 연질캡슐 건강기능식품 D-Day 5 신청 33 / 모",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384449",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-5",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [비단앤컴퍼니] RE:CHARGE 트리트먼트 앰플 물에 닿으면 쫀득한 크림으로 변하는 셀프 히팅 앰플 — 샴푸 후 2분이면 끝나는 비건 PDRN·펩타이드 두피&모발 2 in 1 트리트먼트 D-Day 5 신",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384156",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-5",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [에스제이코스메틱] 닥터루미 PDRN&EGF크림 바이오 기업 연구소장이 직접 설계한 PDRN & 5가지 성장인자(EGF 등) 크림, 광채·보습 크림, (미백·주름개선 2중 기능성) / 스패출러 없이 사용 ",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797381705",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "인스타그램 [샤플] 지미더폭스 다용도 와인 보호백 리뷰 체험단 여행·캠핑 필수템! 와인, 화장품, 기념품 등 깨지기 쉬운 물건을 파손 걱정 없이 안전하게 보관할 수 있는 다용도 보호백입니다. D-Day 2 신청 18",
-      "source": "리뷰어스",
-      "source_type": "웹 체험단",
-      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797241364",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-2",
-      "tags": [
-        "방문/맛집",
-        "숙박/여행"
-      ],
-      "regions": []
-    },
-    {
       "title": "블로그 일산/파주/의정부 [동두천] 동태한그릇 동태탕 2인 (3인이 드실 수 있는 양) + 라면사리 무한리필 + 식전 부침개 (셀프) 제공 D- 14 모집 1 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1798005043",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [
@@ -744,13 +641,13 @@
       ]
     },
     {
-      "title": "블로그 홍대 마포 [홍대] 홍스쭈꾸미 본점 쭈꾸미2인분 + 알마니볶음밥 제공 D- 14 모집 4 잔여수량",
+      "title": "블로그 홍대 마포 [홍대] 홍스쭈꾸미 본점 쭈꾸미2인분 + 알마니볶음밥 제공 D- 13 모집 4 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797817882",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -759,13 +656,13 @@
       ]
     },
     {
-      "title": "블로그 홍대 마포 [홍대입구역] 이대포사골부대찌개 우삼겹 햄듬뿍부대찌개 2인분 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 홍대 마포 [홍대입구역] 이대포사골부대찌개 우삼겹 햄듬뿍부대찌개 2인분 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797817760",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": [
         "홍대"
@@ -776,7 +673,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797568481",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [],
@@ -789,33 +686,33 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797568445",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 수원/화성/평택 [오산] 박달박가네숯불껍데기 오산대역점 5만원 한도 음식 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 수원/화성/평택 [오산] 박달박가네숯불껍데기 오산대역점 5만원 한도 음식 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560283",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": [
         "수원"
       ]
     },
     {
-      "title": "블로그 용인/분당/광주 [용인 ] 박달박가네숯불껍데기 용인둔전점 5만원 무료이용권 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 용인/분당/광주 [용인 ] 박달박가네숯불껍데기 용인둔전점 5만원 무료이용권 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560244",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": [
         "분당",
@@ -824,37 +721,37 @@
       ]
     },
     {
-      "title": "블로그 안양/군포/의왕 [의왕] 가장맛있는족발 의왕역점 족발세트 A, B, C, D 택1 +음료수2캔 또는 보쌈세트 A, B 택1 +음료수2캔 제공 (선택) D- 14 모집 3 잔여수량",
+      "title": "블로그 안양/군포/의왕 [의왕] 가장맛있는족발 의왕역점 족발세트 A, B, C, D 택1 +음료수2캔 또는 보쌈세트 A, B 택1 +음료수2캔 제공 (선택) D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560195",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 수원/화성/평택 [화성] 박달박가네숯불껍데기 향남점 5만원 한도 이용권 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 수원/화성/평택 [화성] 박달박가네숯불껍데기 향남점 5만원 한도 이용권 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560156",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": [
         "수원"
       ]
     },
     {
-      "title": "블로그 속초/강릉/동해 [강릉] 박달박가네숯불껍데기 강릉사천점 45,000원 자유 이용권 제공 D- 14 모집 2 잔여수량",
+      "title": "블로그 속초/강릉/동해 [강릉] 박달박가네숯불껍데기 강릉사천점 45,000원 자유 이용권 제공 D- 13 모집 2 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560128",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": []
     },
@@ -863,7 +760,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560094",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-15",
       "tags": [],
@@ -872,13 +769,13 @@
       ]
     },
     {
-      "title": "블로그 청주/제천/충주 [청주] 신육풍 50,000원 제공 (모든 고기 주문 가능) D- 14 모집 3 잔여수량",
+      "title": "블로그 청주/제천/충주 [청주] 신육풍 50,000원 제공 (모든 고기 주문 가능) D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560070",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -891,77 +788,77 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797560018",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 속초/강릉/동해 [동해] 황해횟집 6만원 한도 이용권 제공 (활어회+곰치국 또는 물회를 꼭 주문) D- 14 모집 4 잔여수량",
+      "title": "블로그 속초/강릉/동해 [동해] 황해횟집 6만원 한도 이용권 제공 (활어회+곰치국 또는 물회를 꼭 주문) D- 13 모집 4 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559571",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 안양/군포/의왕 [인덕원] 심원 민물장어 파김치장어전골 (중)자 제공 D- 6 모집 1 잔여수량",
+      "title": "블로그 안양/군포/의왕 [인덕원] 심원 민물장어 파김치장어전골 (중)자 제공 D- 5 모집 1 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559525",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-6",
+      "dday": "D-5",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 안양/군포/의왕 [청계산] 청계흑염소 70,000원 한도 자유이용권 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 안양/군포/의왕 [청계산] 청계흑염소 70,000원 한도 자유이용권 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559474",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 안양/군포/의왕 [백운호수] 가야금 한상차림밥상 (소불고기정식, 숯불고추장불고기정식, 황태숯불구이정식, 간장꼬막정식) 이중에서 한가지 메뉴 선택( 2인제공) D- 6 모집 3 잔여수량",
+      "title": "블로그 안양/군포/의왕 [백운호수] 가야금 한상차림밥상 (소불고기정식, 숯불고추장불고기정식, 황태숯불구이정식, 간장꼬막정식) 이중에서 한가지 메뉴 선택( 2인제공) D- 5 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559384",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-6",
+      "dday": "D-5",
       "tags": [
         "방문/맛집"
       ],
       "regions": []
     },
     {
-      "title": "블로그 안양/군포/의왕 [인덕원] 임학순 원주추어탕 본점 추어정식(돌솥밥+튀김+전복장, 대하장+추어탕) 제공 D- 6 모집 1 잔여수량",
+      "title": "블로그 안양/군포/의왕 [인덕원] 임학순 원주추어탕 본점 추어정식(돌솥밥+튀김+전복장, 대하장+추어탕) 제공 D- 5 모집 1 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559319",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-6",
+      "dday": "D-5",
       "tags": [],
       "regions": []
     },
     {
-      "title": "블로그 일산/파주/의정부 [포천] 대복복집 메뉴중 60,000원 상당 요리 (복지리 또는 복매운탕, 복튀김, 복불고기 중 선택 ) 2인제공 D- 14 모집 2 잔여수량",
+      "title": "블로그 일산/파주/의정부 [포천] 대복복집 메뉴중 60,000원 상당 요리 (복지리 또는 복매운탕, 복튀김, 복불고기 중 선택 ) 2인제공 D- 13 모집 2 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559200",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -971,13 +868,13 @@
       ]
     },
     {
-      "title": "블로그 용인/분당/광주 [용인] 처인막국수 수육(소) 제공+ 고기전골주는+막국수2인제공 D- 14 모집 5 잔여수량",
+      "title": "블로그 용인/분당/광주 [용인] 처인막국수 수육(소) 제공+ 고기전골주는+막국수2인제공 D- 13 모집 5 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559152",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -988,13 +885,13 @@
       ]
     },
     {
-      "title": "블로그 용인/분당/광주 [경기/광주] 장지리막국수 막국수2인분+불고기전골 제공 D- 14 모집 5 잔여수량",
+      "title": "블로그 용인/분당/광주 [경기/광주] 장지리막국수 막국수2인분+불고기전골 제공 D- 13 모집 5 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559113",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -1006,13 +903,13 @@
       ]
     },
     {
-      "title": "블로그 남양주/하남/이천 [이천] 이천막국수 막국수 2인분+수육(소)+불고기전골+부침개 제공 (35,000원 상당) D- 14 모집 5 잔여수량",
+      "title": "블로그 남양주/하남/이천 [이천] 이천막국수 막국수 2인분+수육(소)+불고기전골+부침개 제공 (35,000원 상당) D- 13 모집 5 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559058",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -1021,13 +918,13 @@
       ]
     },
     {
-      "title": "블로그 수원/화성/평택 [수원] 해품짬 본점 ▶ 3만원한도 이용권 제공 (고기짬뽕 또는 알곤니짬뽕 꼭 선택) D- 14 모집 4 잔여수량",
+      "title": "블로그 수원/화성/평택 [수원] 해품짬 본점 ▶ 3만원한도 이용권 제공 (고기짬뽕 또는 알곤니짬뽕 꼭 선택) D- 13 모집 4 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797559000",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -1036,13 +933,13 @@
       ]
     },
     {
-      "title": "블로그 인천/부천/김포 [송도] 다하누 8만원 식사권 제공 (2인 이상방문 / 정육 코너에서 고기를 골라드시는 것만 가능) D- 14 모집 4 잔여수량",
+      "title": "블로그 인천/부천/김포 [송도] 다하누 8만원 식사권 제공 (2인 이상방문 / 정육 코너에서 고기를 골라드시는 것만 가능) D- 13 모집 4 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558888",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -1052,13 +949,13 @@
       ]
     },
     {
-      "title": "블로그 경기-인천 [의왕] 강원멧돼지 멧돼지삼겹살 2인분+식사 또는 멧돼지 바베큐 2인분 중 랜덤+된장찌개+공기밥식사 제공 D- 14 모집 3 잔여수량",
+      "title": "블로그 경기-인천 [의왕] 강원멧돼지 멧돼지삼겹살 2인분+식사 또는 멧돼지 바베큐 2인분 중 랜덤+된장찌개+공기밥식사 제공 D- 13 모집 3 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558839",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [
         "방문/맛집"
       ],
@@ -1069,13 +966,13 @@
       ]
     },
     {
-      "title": "블로그 일산/파주/의정부 [행주산성] 유림가든 메기매운탕 中 (참게2마리)+돌솥밥 제공 D- 13 모집 1 잔여수량",
+      "title": "블로그 일산/파주/의정부 [행주산성] 유림가든 메기매운탕 中 (참게2마리)+돌솥밥 제공 D- 12 모집 1 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558780",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-13",
+      "dday": "D-12",
       "tags": [],
       "regions": [
         "일산",
@@ -1083,13 +980,13 @@
       ]
     },
     {
-      "title": "블로그 송파 잠실 [잠실] 풍년닭도리탕 닭도리탕 2인분 + 쫄면사리 제공 D- 13 모집 5 잔여수량",
+      "title": "블로그 송파 잠실 [잠실] 풍년닭도리탕 닭도리탕 2인분 + 쫄면사리 제공 D- 12 모집 5 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558697",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-13",
+      "dday": "D-12",
       "tags": [],
       "regions": [
         "송파",
@@ -1097,26 +994,26 @@
       ]
     },
     {
-      "title": "블로그 남양주/하남/이천 [양평] 포앤박 양평 베트남쌀국수 베트남 북부사파 쌀국수+솟방+월남쌈+베트남 레몬녹차 제공 D- 14 모집 5 잔여수량",
+      "title": "블로그 남양주/하남/이천 [양평] 포앤박 양평 베트남쌀국수 베트남 북부사파 쌀국수+솟방+월남쌈+베트남 레몬녹차 제공 D- 13 모집 5 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558461",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": [
         "양주"
       ]
     },
     {
-      "title": "블로그 수원/화성/평택 [화성 남양] 머슴고기 화성시청점 머슴모듬(55,000원) 제공 D- 13 모집 4 잔여수량",
+      "title": "블로그 수원/화성/평택 [화성 남양] 머슴고기 화성시청점 머슴모듬(55,000원) 제공 D- 12 모집 4 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558199",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-13",
+      "dday": "D-12",
       "tags": [
         "방문/맛집"
       ],
@@ -1129,7 +1026,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797558036",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [],
@@ -1140,7 +1037,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797557925",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-15",
       "tags": [],
@@ -1156,7 +1053,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797226150",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-6",
       "tags": [],
@@ -1170,7 +1067,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206365",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1184,7 +1081,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206332",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1197,7 +1094,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206213",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1210,7 +1107,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206180",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1223,7 +1120,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206158",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1238,7 +1135,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206131",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1251,7 +1148,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797206062",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1264,7 +1161,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205982",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1277,7 +1174,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205930",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1288,7 +1185,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205903",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1301,7 +1198,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205847",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1312,7 +1209,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205496",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1325,7 +1222,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1797205436",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1336,7 +1233,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1796951393",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [
@@ -1350,13 +1247,13 @@
       ]
     },
     {
-      "title": "블로그 동대문 중랑 [먹골역] 통돼지 김치찌개 3만원 한도 이용권 제공 D- 14 모집 2 잔여수량",
+      "title": "블로그 동대문 중랑 [먹골역] 통돼지 김치찌개 3만원 한도 이용권 제공 D- 13 모집 2 잔여수량",
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1796254314",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-14",
+      "dday": "D-13",
       "tags": [],
       "regions": []
     },
@@ -1365,7 +1262,7 @@
       "source": "더먹자",
       "source_type": "웹 체험단",
       "url": "https://www.themukja.com/review_campaign.php?cp_id=1795569062",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-14",
       "tags": [
@@ -1382,7 +1279,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999923",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1395,7 +1292,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999922",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1408,7 +1305,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999857",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1422,7 +1319,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999856",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1432,11 +1329,11 @@
       ]
     },
     {
-      "title": "블로그 방문형 [경기 수원] 숯뚜껑 수원삼성점 네이버 블로그 체험단 D-Day 5 신청 2 / 모집 7",
+      "title": "블로그 방문형 [경기 수원] 숯뚜껑 수원삼성점 네이버 블로그 체험단 D-Day 5 신청 3 / 모집 7",
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999728",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1450,7 +1347,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999689",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1463,7 +1360,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999608",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1477,7 +1374,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797998971",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1490,7 +1387,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797998856",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1503,7 +1400,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797999607",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1516,7 +1413,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1798000860",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1530,7 +1427,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1798000974",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [],
@@ -1539,11 +1436,11 @@
       ]
     },
     {
-      "title": "블로그 + 20,000P 기자단 [기자단] 중소기업혁신바우처 네이버 블로그 기자단 D-Day 5 신청 31 / 모집 10",
+      "title": "블로그 + 20,000P 기자단 [기자단] 중소기업혁신바우처 네이버 블로그 기자단 D-Day 5 신청 32 / 모집 10",
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1798000920",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-5",
       "tags": [
@@ -1556,7 +1453,7 @@
       "source": "스토리앤미디어",
       "source_type": "웹 체험단",
       "url": "https://www.storyn.kr/review_campaign.php?cp_id=1797832943",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -1565,11 +1462,376 @@
       "regions": []
     },
     {
+      "title": "을지로입구역 달리181 을지로점 4만원 식사권 1일 남음 신청 28명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162758",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "서초구 방배동 앵그리 곰바 식사 2인 제공 (메뉴에 따라 포장도 가능) 1일 남음 신청 23명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162631",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "서현역 참치대가 서현점 난 1인 75.000원 or 2인 150.000원 제공 3일 남음 신청 64명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1163255",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "광주 수완 신쭈꾸미 수완점 5만원 식사권 ** 당일 예약 / 2인 이상 체험 가능 1일 남음 신청 36명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162773",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "광주"
+      ]
+    },
+    {
+      "title": "구로디지털단지역 오대양참치 하이스페셜 2인 제공 (약 10만원 상당) 4일 남음 신청 29명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1163718",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "화성 동탄 온비프 10만원 이용권(A코스,B코스,C단품 중 선택1) ** 2인기준입니다. ** 캠페인미션 확인 후 진행 필수 3일 남음 신청 29명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1163583",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "클립 인천 을왕동 알로하보일링크랩 을왕본점 알로하보일링크랩(2인) 3일 남음 신청 20명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1163268",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "인천"
+      ]
+    },
+    {
+      "title": "성신여대입구역 나카산도 성신여대입구역점 나카산도 3개 랜덤 제공 (포장체험) 1일 남음 신청 43명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162799",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "서초구 방배동 신비초밥 4만원 식사권 **2인 체험만 가능 1일 남음 신청 27명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162830",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "양재역 퀸즈가든 양재점 디너스페셜 2인 + 생맥주 무한리필 2인 + 음료 식사권 (8만원 상당) ** 2인이상 방문시 추가비용 발생됩니다 ** 블로그리뷰1개+영수증리뷰1개 필수 2일 남음 신청 44명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1163032",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "배송 오징어젓 낙지젓 젓갈 낙지 어리굴젓 등 9종 오징어젓 or 갈치속젓 or 창난젓갈 or 오징어젓 중 '小' 택 1 제공 (배송비 포함 15,000원) ✅ 블로그 리뷰 1개 + 스토어 리뷰 1개 ✅ 상품 선결제 ",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1164275",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "배송 특허받은 솔잎 간장게장 숫게장 양념게장 1kg 간장게장(숫게) 1kg (500g 2마리) 35,000원 + 배송비 5000원 ✅ 1kg 상품 주문이나 실제 게장 키로수는 500g으로 제공됩니다. ✅ 블로그 리뷰",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1164274",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "릴스 평택 서정리역 금성양꼬치 5만원 식사권 ** 릴스1개+영수증리뷰1개 필수 1일 남음 신청 2명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162606",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "대구 진천역 로드제이헤어 레이어드컷 + 두피스켈링 + 샴푸 (포토존촬영이 필요하므로 화장,밝은옷 필수 숙지 후 체험 신청 요청 부탁드려요 사전예약문자로만 부탁 머리사진, 모발상태 필수 ) ** 미디움길이이상신청가능 ",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162656",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "대구"
+      ]
+    },
+    {
+      "title": "릴스 구리 갈매동 리미트 5만원 식사권 1일 남음 신청 3명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162627",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "파주 목동동 살롱블롱디캣츠 10만원 이용권 (단일메뉴) 1일 남음 신청 2명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162609",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "파주"
+      ]
+    },
+    {
+      "title": "영천 망정동 돼지친구네 4만원 식사권 1일 남음 신청 3명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162739",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "파주 목동동 살롱블롱디캣츠 10만원 이용권 (단일메뉴) 1일 남음 신청 3명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162712",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "파주"
+      ]
+    },
+    {
+      "title": "부산 온천동 동래대게 3만원 할인권 (대게 1인당 1kg 필수 주문) ** 초과금 체험단 부담 ** 행사 품목 체험 불가 ** 포장 불가 1일 남음 신청 0명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162857",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "부산"
+      ]
+    },
+    {
+      "title": "추자도 오동여식당 3만원 식사권 1일 남음 신청 0명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162791",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "전주 서신동 GYM408 헬스장 1개월 이용권 + PT 1회 ** PT는 무료이용기간 안에 소진미션!! ** 대리체험 불가 1일 남음 신청 0명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162779",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "전주"
+      ]
+    },
+    {
+      "title": "강릉 포남동 보이스스튜디오 원포인트 보컬레슨 1인체험(30분) or 2인체험(1시간) 1일 남음 신청 0명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162769",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "광명역 닷센스 1. 헤어라인 2. 정수리 3. 가르마 4. 구렛나루 1~4번 중 택1 (100~200 만원 상당) ** 재료비 8만원 리뷰어 부담 발생 합니다. ** 상담 후 진행되는 캠페인 입니다. ** 시술 3회",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162653",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "양산 물금 바른 골프피팅센터 본점 체험 순서 1. 내 몸에 맞는 골프채 선택 (골프 피팅) 2. 골프 레슨 3. 골프 그립 교환 4. 골프 클럽 AS ** 총 30분 가량 소요됩니다 1일 남음 신청 1명 / 모집 5",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162775",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "릴스 김해 삼정동 김범준피자 BEST칼조네라지 주류세트 34,500원 ( 잠봉칼조네 OR 매콤불고기칼조네 + 치즈오븐스파게티 , 음료 선택 맥주2 잔 OR 레드와인 2잔 ) * 릴스리뷰 1개+영수증리뷰 1개 필수포함",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1161533",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "대전 도안동 솔레벤토 5만원 식사권 (사장님 추천메뉴) ** 캠페인미션 확인 후 진행 필수 ** 주말 체험불가 1일 남음 신청 40명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162608",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "대전"
+      ]
+    },
+    {
+      "title": "클립 포항 스모프양념통닭 송도점 3만원 식사권(메뉴선택 자유, 주류금액 별도) 1일 남음 신청 7명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162605",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "송도"
+      ]
+    },
+    {
+      "title": "잠실새내역 Hair by 우호우상 잠실새내점 1. 무코타 클리닉 2. 열펌 3. 매직 4. 염색 1~4 중 택1 ** 커트 시 추가비용 발생됩니다 ** 주말 체험불가 1일 남음 신청 17명 / 모집 5명",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1162573",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "잠실"
+      ]
+    },
+    {
+      "title": "김해 삼정동 김범준피자 BEST칼조네라지 주류세트 34,500원 ( 잠봉칼조네 OR 매콤불고기칼조네 + 치즈오븐스파게티 , 음료 선택 맥주2 잔 OR 레드와인 2잔 ) * 블로그리뷰 1개+영수증리뷰 1개 필수포함 .",
+      "source": "미블",
+      "source_type": "웹 체험단",
+      "url": "https://www.mrblog.net/campaigns/1161466",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
       "title": "구강 유산균 2일 남음",
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/288012",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1580,7 +1842,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/288057",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1591,7 +1853,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000204",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1602,18 +1864,18 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000215",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "모락 말발굽 현관문 도어 스토퍼 2일 남음",
+      "title": "스피엘 피오 가습기 4일 남음",
       "source": "링블",
       "source_type": "웹 체험단",
-      "url": "https://www.ringble.co.kr/campaign/9000203",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://www.ringble.co.kr/campaign/9000260",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1624,7 +1886,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000291",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1637,7 +1899,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000288",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1650,7 +1912,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000263",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1661,7 +1923,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000256",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1674,7 +1936,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000241",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [
@@ -1690,7 +1952,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000238",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1705,7 +1967,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000237",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1719,7 +1981,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000236",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1732,7 +1994,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000233",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1745,7 +2007,7 @@
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000232",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
@@ -1755,79 +2017,66 @@
       ]
     },
     {
-      "title": "b 제품 블로그 1차 브킨즈 헤어리 라운드넥 가디건 브킨즈 헤어리 라운드넥 가디건 [차콜](44-55사이즈) 2일 남음 신청 367 / 5 명",
+      "title": "b 제품 블로그 1차 모락 말발굽 현관문 도어 스토퍼 모락 말발굽 현관문 도어 스토퍼 2일 남음 신청 378 / 10 명",
+      "source": "링블",
+      "source_type": "웹 체험단",
+      "url": "https://www.ringble.co.kr/campaign/9000203",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "b 제품 블로그 1차 브킨즈 헤어리 라운드넥 가디건 브킨즈 헤어리 라운드넥 가디건 [차콜](44-55사이즈) 2일 남음 신청 373 / 5 명",
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000137",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "b 제품 블로그 20차 스피엘 피오 가습기 스피엘 피오 가습기 1개 4일 남음 신청 361 / 3 명",
-      "source": "링블",
-      "source_type": "웹 체험단",
-      "url": "https://www.ringble.co.kr/campaign/9000260",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "b 제품 블로그 1차 구연산 담은 주방세제 알로에베라향 구연산 담은 주방세제 알로에베라향 4L 1개 3일 남음 신청 319 / 10 명",
+      "title": "b 제품 블로그 1차 구연산 담은 주방세제 알로에베라향 구연산 담은 주방세제 알로에베라향 4L 1개 3일 남음 신청 338 / 10 명",
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000306",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "b 제품 블로그 1차 세탁조 클리너 세탁조 클리너 150g 8개 (600g 2박스) 3일 남음 신청 308 / 10 명",
+      "title": "b 제품 블로그 1차 세탁조 클리너 세탁조 클리너 150g 8개 (600g 2박스) 3일 남음 신청 322 / 10 명",
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/9000307",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "b 제품 블로그 1차 하이스토리 프리스티지 피디알엔 세라마이드 크림 하이스토리 프리스티지 피디알엔 세라마이드 크림 1개 1일 남음 신청 289 / 5 명",
+      "title": "b 제품 블로그 1차 하이스토리 프리스티지 피디알엔 세라마이드 크림 하이스토리 프리스티지 피디알엔 세라마이드 크림 1개 1일 남음 신청 294 / 5 명",
       "source": "링블",
       "source_type": "웹 체험단",
       "url": "https://www.ringble.co.kr/campaign/288063",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": []
     },
     {
-      "title": "모단 추천 배송형 D-11 용한사주 재회운 연애사주 재회운 연애사주 풀이집 이용 쿠폰 1장 (29,800원) 네이버 블로그 재택 신청 12 /30명 남은 자리 18",
-      "source": "모두의체험단",
+      "title": "HP 옴니북 5 에어 AI 14-mh0276TU (SSD 512GB) 노트북 체험단",
+      "source": "다나와체험단",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3559",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-11",
-      "tags": [
-        "제품/배송형"
-      ],
-      "regions": []
-    },
-    {
-      "title": "모단 추천 배송형 D-2 쓰레드 향수 디스커버리 체험단 디스커버리 세트 1개 (각 3ml, 총 2종) 쓰레드 오비에르 신청 22 /20명 경쟁률 1.1 : 1",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3549",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://event.danawa.com/hp_261224",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -1836,299 +2085,236 @@
       "regions": []
     },
     {
-      "title": "모단 추천 방문형 상시모집 러브나우 로테이션 소개팅 건대점 3만원 상당 · 로테이션 소개팅 참석권 네이버 블로그 서울 광진구 신청 0 /9999명 남은 자리 9999",
-      "source": "모두의체험단",
+      "title": "아이젠 인클린R 클래식 IB-7900RN 비데 체험단",
+      "source": "다나와체험단",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3435",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://event.danawa.com/izen_261224",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "모단 추천 방문형 준비중 팝네일 이달아 체험단 8.5만원 상당 · 이달의 아트 네이버 블로그 +1 서울 서초구 신청 7 /2명 경쟁률 3.5 : 1",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3447",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "방문형 D-13 라벗제이 가람점 여성 데일리룩 옷가게 체험단 모집 총 5만 원 혜택: 매장에서 5만 원 상당 구매 시 현장 3만 원 지원 + 네이버 블로그·인스타그램 후기 완료 확인 후 2만 원 페이백 네이버 블로그",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3574",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-13",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "방문형 D-13 루하리움 무인체험공방 테라리움 체험 셀프 테라리움 체험 1개 네이버 블로그 울산 남구 신청 0 /5명 남은 자리 5",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3573",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-13",
-      "tags": [],
-      "regions": [
-        "울산"
-      ]
-    },
-    {
-      "title": "방문형 D-6 숯불 직화 장어덮밥(히츠마부시) · 가마솥밥 우나기쇼쿠도 1인 식사권 (최대 3만원 상당) 네이버 블로그 +1 서울 서초구 신청 2 /10명 남은 자리 8",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3572",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-6",
+      "dday": "D-2",
       "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "배송형 D-1 오픈 AI 사주 보기전에 내 사주 직접 알아보는 종이 워크북 10P 2.5만원 상당 · 「나의 운세 사용설명서」 기초편 A4 가로 인쇄본 1부(10P) · 배송비 무료 (별도 원고료 없음) 네이버 블로",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3571",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-1",
-      "tags": [
-        "기자단/원고료",
         "제품/배송형"
       ],
       "regions": []
     },
     {
-      "title": "기자단 D-6 정통사주·2027 신년운세·연애운 중 하나 무료, 온라인 사주 블로그 체험단 10명 24,900원 상당 · 온라인 사주 전체 풀이 1개 (정통사주·2027 신년운세·연애운 중 선택) 네이버 블로그 +1",
-      "source": "모두의체험단",
+      "title": "마이크로닉스 WIZMAX AI AIRZEN 160 XL 케이스 체험단",
+      "source": "다나와체험단",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3570",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://event.danawa.com/micronics_261222",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-6",
+      "dday": "D-10",
       "tags": [
-        "기자단/원고료"
+        "제품/배송형"
       ],
       "regions": []
     },
     {
-      "title": "방문형 D-15 레인보우네일 뷰티샵 체험단 뷰티 서비스 무료 체험 (최대 5만원) 네이버 블로그 +3 경기 성남시 신청 0 /7명 남은 자리 7",
-      "source": "모두의체험단",
+      "title": "CWT NOVA-M 850W 80PLUS골드 ATX3.1 파워 체험단",
+      "source": "다나와체험단",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3569",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://event.danawa.com/cwt_261221",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-15",
-      "tags": [],
-      "regions": [
-        "경기",
-        "성남"
-      ]
+      "dday": "D-2",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
     },
     {
-      "title": "방문형 D-25 상왕십리 도틀리 헤어스트록 눈썹 오픈 후기 모델 (무료) 30만원 상당 · 헤어스트록 눈썹 1회 무료 체험 (리터치 별도) 네이버 블로그 +1 서울 성동구 신청 1 /5명 남은 자리 4",
-      "source": "모두의체험단",
+      "title": "마이크로닉스 ICEROCK SL-360 폴드 IPS LCD 쿨러 체험단",
+      "source": "다나와체험단",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3568",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://event.danawa.com/micronics_261217",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-5",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "블로그 [천혜복] 천혜복 간장게장/전복장/새우장/전복환 고급 레스토랑에서 즐기던 프리미엄 수산물 요리를 가정에서도 간편하게 즐길 수 있도록 제품을 개발하고 있으며, 맛과 품질, 편리함을 동시에 추구합니다. D-Day",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1798082375",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "블로그 [천혜복] 천혜복 간장게장/전복장/새우장/전복환 고급 레스토랑에서 즐기던 프리미엄 수산물 요리를 가정에서도 간편하게 즐길 수 있도록 제품을 개발하고 있으며, 맛과 품질, 편리함을 동시에 추구합니다. D-Day",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1798074089",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "블로그 [누아벨] 누아벨 듀얼 버블 세럼 토너 수분 보호를 위한 엑토인과 피부 컨디션 케어를 고려한 수삼 유래 엑소좀을 담은 버블 세럼 토너 입니다. 버블 세럼층과 에센스 토너층을 흔들어 섞고 펌핑하면 미세 거품이 ",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797995926",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [황금옥] 미미붕어빵 반죽 밀키트 + 붕어빵팬 2구/4구 세트 포장마차에 30년 납품하던 반죽 그대로, 기름칠 없이 붓고 굽기만 하면 집에서 완성되는 붕어빵 밀키트입니다. D-Day 11 신청 32 / 모",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797845630",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-11",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [실비노] 조이녹스 와인 칠링백 + EVA 보냉가방 세트 냉동실에 얼린 칠링백을 와인에 꽂고 EVA 보냉가방에 담아 휴대하면 4~6시간 이상 시원함이 유지되어, 송년·신년 모임이나 BYOB(Bring Yo",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384908",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [천우당] 오르메가 식물성 오메가-3 연질캡슐 국내산 들깨를 저온압착 공법으로 짠 고품질 생들기름 유래 식물성 오메가-3와 비타민 A, D, E를 담은 연질캡슐 건강기능식품 D-Day 5 신청 33 / 모",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384449",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-5",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [비단앤컴퍼니] RE:CHARGE 트리트먼트 앰플 물에 닿으면 쫀득한 크림으로 변하는 셀프 히팅 앰플 — 샴푸 후 2분이면 끝나는 비건 PDRN·펩타이드 두피&모발 2 in 1 트리트먼트 D-Day 5 신",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797384156",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-5",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [에스제이코스메틱] 닥터루미 PDRN&EGF크림 바이오 기업 연구소장이 직접 설계한 PDRN & 5가지 성장인자(EGF 등) 크림, 광채·보습 크림, (미백·주름개선 2중 기능성) / 스패출러 없이 사용 ",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797381705",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "인스타그램 [샤플] 지미더폭스 다용도 와인 보호백 리뷰 체험단 여행·캠핑 필수템! 와인, 화장품, 기념품 등 깨지기 쉬운 물건을 파손 걱정 없이 안전하게 보관할 수 있는 다용도 보호백입니다. D-Day 2 신청 18",
+      "source": "리뷰어스",
+      "source_type": "웹 체험단",
+      "url": "https://reviewus.co.kr/review_campaign.php?cp_id=1797241364",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-2",
+      "tags": [
+        "방문/맛집",
+        "숙박/여행"
+      ],
+      "regions": []
+    },
+    {
+      "title": "D-25 참여형 신청 25 / 10명 영화 <광야시대> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
+      "source_type": "웹 체험단",
+      "url": "https://brivyy.co.kr/campaign/1798027307652",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-25",
-      "tags": [],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "배송형 D-12 [셀라 SELAH] 12만원 상당 웰컴키트 제공｜하루 한 잔 웰니스 루틴 릴스 체험단 모집 제품 무료 제공 (택배 발송) 인스타그램 +2 서울 강남구 신청 27 /10명 경쟁률 2.7 : 1",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3567",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-12",
       "tags": [
-        "제품/배송형"
-      ],
-      "regions": [
-        "서울",
-        "강남"
-      ]
-    },
-    {
-      "title": "방문형 D-1 오픈 정관 한식맛집 최대 3만원 제공 네이버 블로그 부산 기장군 신청 0 /10명 남은 자리 10",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3566",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-1",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "부산"
-      ]
-    },
-    {
-      "title": "배송형 D-5 템값에서 내 픽셀방 꾸미기 · 한정판 벚꽃 분재 (온라인 체험) 템값 무료 체험과 선정자 한정 디지털 소품 ‘벚꽃 분재’ 1개 (초대 등록 후 첫 픽셀방 저장 시 지급) 네이버 블로그 제이컴퍼니 신청 ",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3565",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-5",
-      "tags": [
-        "제품/배송형"
+        "문화/영화"
       ],
       "regions": []
     },
     {
-      "title": "방문형 D-29 특별한 효도선물 '인생곡 녹음' 체험단 모집 18만원 상당 · 1시간 30분 녹음 후보정을 거친 음원 네이버 블로그 +3 디와이엔테크스튜디오 신청 0 /10명 남은 자리 10",
-      "source": "모두의체험단",
+      "title": "D-15 참여형 신청 33 / 5명 영화 <역분사 가족> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3564",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://brivyy.co.kr/campaign/1797935635270",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-29",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "방문형 D-5 12시간 정성으로 끓인 보약 같은 진국 설렁탕 2그릇 체험단 2.2만원 상당 · 12시간 정성으로 끓인 진국 설렁탕 2그릇 (2인 방문 · 무료 증정) 네이버 블로그 경기 용인시 신청 6 /5명 경쟁률",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3563",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-5",
-      "tags": [],
-      "regions": [
-        "경기",
-        "용인"
-      ]
-    },
-    {
-      "title": "배송형 D-5 온라인 바이운 2027 신년운세 체험단 모집! 5만 원 상당의 포인트 제공 5만원 상당 · [바이운] 2027 신년운세 온라인 체험단 모집 (50,000P 제공) 네이버 블로그 +1 바이운 신청 15 ",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3562",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-5",
+      "dday": "D-15",
       "tags": [
-        "제품/배송형"
+        "문화/영화"
       ],
       "regions": []
     },
     {
-      "title": "기자단 D-11 성형사주 체험단 모집 성형사주 리포트 1회 + 성형궁합 1회 + 2027 뷰티 캘린더 1회 네이버 블로그 별자리책방 신청 1 /10명 남은 자리 9",
-      "source": "모두의체험단",
+      "title": "D-8 참여형 신청 33 / 5명 영화 <그랑프리 오브 유럽: 레이싱 대소동> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3561",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://brivyy.co.kr/campaign/1797857234139",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-11",
+      "dday": "D-8",
       "tags": [
-        "기자단/원고료"
+        "문화/영화"
       ],
       "regions": []
     },
     {
-      "title": "배송형 D-4 알엑스60(AirX60) 초강력 악취제거제 500ml 체험 16,900원 상당 · 알엑스60(AirX60) 초강력 악취제거제 500ml 1개 (무료배송) 네이버 블로그 +1 서울 구로구 신청 101 /",
-      "source": "모두의체험단",
+      "title": "D-8 참여형 신청 42 / 5명 영화 <우리는 외계인> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3560",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://brivyy.co.kr/campaign/1797573834984",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-4",
+      "dday": "D-8",
       "tags": [
-        "제품/배송형"
-      ],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "방문형 D-10 동동가정식덮밥 맛집 체험단 2인 식사권 (최대 3만원 상당) 네이버 블로그 서울 마포구 신청 6 /10명 남은 자리 4",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3558",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-10",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "서울"
-      ]
-    },
-    {
-      "title": "방문형 D-26 파메스팟 판교 뷰티샵 체험단 12만원 상당 · 페이셜 스타터 케어(40분) 네이버 블로그 +2 경기 성남시 신청 4 /10명 남은 자리 6",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3557",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-26",
-      "tags": [],
-      "regions": [
-        "경기",
-        "성남"
-      ]
-    },
-    {
-      "title": "방문형 D-10 눈썹문신 반영구 체험 모집 20만원 상당 · 눈썹문신, 반영구 네이버 블로그 +1 강원 원주시 신청 2 /3명 남은 자리 1",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3556",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-10",
-      "tags": [],
-      "regions": [
-        "강원"
-      ]
-    },
-    {
-      "title": "배송형 D-2 기출 풀고 바로 질문하는 수능 국어 온라인 학습, 큐빗스터디 30일 무료 체험단 8.9만원 상당 · 큐빗스터디 수능 국어 30일 이용권 (독서, 문학, 문법 모두 포함, 온라인 계정으로 지급) 네이버 ",
-      "source": "모두의체험단",
-      "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3543",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-2",
-      "tags": [
-        "제품/배송형"
+        "문화/영화"
       ],
       "regions": []
     },
     {
-      "title": "배송형 D-1 승인제 소개팅 앱 육각형 2주 체험단 (여성 신청자 전원 참여) 소개팅 앱 2주 체험 + 앱 포인트 헥스 최대 300개 네이버 블로그 +1 제이와이엠 신청 1 /10명 남은 자리 9",
-      "source": "모두의체험단",
+      "title": "마감임박 참여형 신청 52 / 5명 영화 <천사의 알> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
       "source_type": "웹 체험단",
-      "url": "https://modan.kr/campaigns/3542",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://brivyy.co.kr/campaign/1797253111010",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "D-1",
+      "dday": "",
       "tags": [
-        "제품/배송형"
+        "문화/영화"
+      ],
+      "regions": []
+    },
+    {
+      "title": "마감임박 참여형 신청 81 / 5명 영화 <쉘부르의 우산> 기대 리뷰 10,000P 제공",
+      "source": "브리비",
+      "source_type": "웹 체험단",
+      "url": "https://brivyy.co.kr/campaign/1796877703687",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [
+        "문화/영화"
       ],
       "regions": []
     },
@@ -2137,7 +2323,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330978",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-3",
       "tags": [
@@ -2152,7 +2338,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330967",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2167,7 +2353,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330836",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2176,11 +2362,11 @@
       "regions": []
     },
     {
-      "title": "B [영수증/블로그] [창원] 다이버회장어구이 50,000원 식사권 제공 D-1 신청 5 / 4",
+      "title": "B [영수증/블로그] [창원] 다이버회장어구이 50,000원 식사권 제공 D-1 신청 6 / 4",
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330958",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2193,7 +2379,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330912",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [],
@@ -2206,7 +2392,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330923",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2221,7 +2407,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330953",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2236,7 +2422,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330955",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2251,7 +2437,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330956",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-3",
       "tags": [
@@ -2266,7 +2452,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330957",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2281,7 +2467,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330959",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2294,7 +2480,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330961",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2307,7 +2493,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330962",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [],
@@ -2318,7 +2504,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330963",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2333,7 +2519,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330960",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2348,7 +2534,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330969",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2361,7 +2547,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330971",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-1",
       "tags": [
@@ -2374,7 +2560,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330975",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-11",
       "tags": [
@@ -2389,7 +2575,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330976",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-12",
       "tags": [
@@ -2402,7 +2588,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330979",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-10",
       "tags": [
@@ -2417,7 +2603,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330982",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-8",
       "tags": [
@@ -2432,7 +2618,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330980",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-10",
       "tags": [
@@ -2447,7 +2633,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330981",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-15",
       "tags": [
@@ -2460,7 +2646,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330984",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-11",
       "tags": [
@@ -2475,7 +2661,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330928",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2488,7 +2674,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330931",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2499,11 +2685,11 @@
       ]
     },
     {
-      "title": "B [영수증/블로그] [대전둔산직영점] 고메스퀘어 2인식사권제공 (런치/디너/주말 상관없음) D-2 신청 47 / 20",
+      "title": "B [영수증/블로그] [대전둔산직영점] 고메스퀘어 2인식사권제공 (런치/디너/주말 상관없음) D-2 신청 48 / 20",
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330927",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2514,11 +2700,11 @@
       ]
     },
     {
-      "title": "B [영수증/블로그] [김포구래점] 고메스퀘어 2인식사권제공 (런치/디너/주말 상관없음) D-2 신청 47 / 20",
+      "title": "B [영수증/블로그] [김포구래점] 고메스퀘어 2인식사권제공 (런치/디너/주말 상관없음) D-2 신청 48 / 20",
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330925",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2531,7 +2717,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330926",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2546,7 +2732,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330930",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2559,7 +2745,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330924",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2572,7 +2758,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330929",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2587,7 +2773,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330964",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-9",
       "tags": [
@@ -2603,7 +2789,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330948",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [],
@@ -2616,7 +2802,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330977",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-3",
       "tags": [
@@ -2631,7 +2817,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330972",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-19",
       "tags": [],
@@ -2644,7 +2830,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330966",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-3",
       "tags": [
@@ -2657,7 +2843,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330940",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-9",
       "tags": [
@@ -2672,7 +2858,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330974",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2687,7 +2873,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330973",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2703,7 +2889,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330983",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-8",
       "tags": [
@@ -2718,7 +2904,7 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330970",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-2",
       "tags": [
@@ -2733,470 +2919,344 @@
       "source": "플레이뷰",
       "source_type": "웹 체험단",
       "url": "https://playview.co.kr/campaign/view?cp_id=330968",
-      "published_at": "2026-12-26 09:39",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "D-4",
       "tags": [],
       "regions": []
     },
     {
-      "title": "한티역 퀸즈가든 대치점 디너스페셜 2인 + 생맥주 무한리필 2인 + 음료 식사권 (8만원 상당) ** 2인이상 방문시 추가비용 발생됩니다 ** 블로그리뷰1개+영수증리뷰1개 필수 2일 남음 신청 32명 / 모집 5명",
-      "source": "미블",
+      "title": "모단 추천 배송형 D-11 용한사주 재회운 연애사주 재회운 연애사주 풀이집 이용 쿠폰 1장 (29,800원) 네이버 블로그 재택 신청 15 /30명 남은 자리 15",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1163020",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3559",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-11",
       "tags": [
-        "방문/맛집"
+        "제품/배송형"
       ],
       "regions": []
     },
     {
-      "title": "강남구 삼성동 프렌코커피 1인 - 프렌치토스트1개 + 음료1잔 + 진한 밀크아이스크림 2인 - 프렌치토스트1개 + 음료2잔 + 진한 밀크아이스크림 2일 남음 신청 32명 / 모집 5명",
-      "source": "미블",
+      "title": "모단 추천 배송형 D-2 쓰레드 향수 디스커버리 체험단 디스커버리 세트 1개 (각 3ml, 총 2종) 쓰레드 오비에르 신청 23 /20명 경쟁률 1.2 : 1",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162922",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3549",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-2",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "모단 추천 방문형 상시모집 러브나우 로테이션 소개팅 건대점 3만원 상당 · 로테이션 소개팅 참석권 네이버 블로그 서울 광진구 신청 0 /9999명 남은 자리 9999",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3435",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
       "regions": [
+        "서울"
+      ]
+    },
+    {
+      "title": "모단 추천 방문형 준비중 팝네일 이달아 체험단 8.5만원 상당 · 이달의 아트 네이버 블로그 +1 서울 서초구 신청 7 /2명 경쟁률 3.5 : 1",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3447",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "서울"
+      ]
+    },
+    {
+      "title": "방문형 D-13 라벗제이 가람점 여성 데일리룩 옷가게 체험단 모집 총 5만 원 혜택: 매장에서 5만 원 상당 구매 시 현장 3만 원 지원 + 네이버 블로그·인스타그램 후기 완료 확인 후 2만 원 페이백 네이버 블로그",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3574",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-13",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "방문형 D-13 루하리움 무인체험공방 테라리움 체험 셀프 테라리움 체험 1개 네이버 블로그 울산 남구 신청 0 /5명 남은 자리 5",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3573",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-13",
+      "tags": [],
+      "regions": [
+        "울산"
+      ]
+    },
+    {
+      "title": "방문형 D-6 숯불 직화 장어덮밥(히츠마부시) · 가마솥밥 우나기쇼쿠도 1인 식사권 (최대 3만원 상당) 네이버 블로그 +1 서울 서초구 신청 11 /10명 경쟁률 1.1 : 1",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3572",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-6",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "서울"
+      ]
+    },
+    {
+      "title": "배송형 D-9 AI 사주 보기전에 내 사주 직접 알아보는 종이 워크북 10P 2.5만원 상당 · 「나의 운세 사용설명서」 기초편 A4 가로 인쇄본 1부(10P) · 배송비 무료 (별도 원고료 없음) 네이버 블로그 +",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3571",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-9",
+      "tags": [
+        "기자단/원고료",
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "기자단 D-6 정통사주·2027 신년운세·연애운 중 하나 무료, 온라인 사주 블로그 체험단 10명 24,900원 상당 · 온라인 사주 전체 풀이 1개 (정통사주·2027 신년운세·연애운 중 선택) 네이버 블로그 +1",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3570",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-6",
+      "tags": [
+        "기자단/원고료"
+      ],
+      "regions": []
+    },
+    {
+      "title": "방문형 D-15 레인보우네일 뷰티샵 체험단 뷰티 서비스 무료 체험 (최대 5만원) 네이버 블로그 +3 경기 성남시 신청 0 /7명 남은 자리 7",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3569",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-15",
+      "tags": [],
+      "regions": [
+        "경기",
+        "성남"
+      ]
+    },
+    {
+      "title": "방문형 D-25 상왕십리 도틀리 헤어스트록 눈썹 오픈 후기 모델 (무료) 30만원 상당 · 헤어스트록 눈썹 1회 무료 체험 (리터치 별도) 네이버 블로그 +1 서울 성동구 신청 1 /5명 남은 자리 4",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3568",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-25",
+      "tags": [],
+      "regions": [
+        "서울"
+      ]
+    },
+    {
+      "title": "배송형 D-12 [셀라 SELAH] 12만원 상당 웰컴키트 제공｜하루 한 잔 웰니스 루틴 릴스 체험단 모집 제품 무료 제공 (택배 발송) 인스타그램 +2 서울 강남구 신청 31 /10명 경쟁률 3.1 : 1",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3567",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-12",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": [
+        "서울",
         "강남"
       ]
     },
     {
-      "title": "대구 신매동 오마이 스시뷔페 2인 무한리필 제공 (4.5~5.5만원 상당) ** 블로그리뷰 1개+ 영수증리뷰 1개 작성 필수 1일 남음 신청 75명 / 모집 5명",
-      "source": "미블",
+      "title": "방문형 D-1 오픈 정관 한식맛집 최대 3만원 제공 네이버 블로그 부산 기장군 신청 0 /10명 남은 자리 10",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162622",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3566",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "대구"
-      ]
-    },
-    {
-      "title": "의왕 학의동 청산별곡 백운호수점 솥밥한상 (2인) + 추가메뉴 선택 1 제공 (약 44,000원 상당) ** 2인 체험으로 진행되는 캠페인 입니다. / 3인 이상 방문 시 1인1메뉴 추가 주문 필수(초둥학생 이상) ",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1163706",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "강서구 마곡동 오레타치카레 마곡점 3만원 식사권 2일 남음 신청 21명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1163151",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-1",
       "tags": [
         "방문/맛집"
       ],
-      "regions": []
-    },
-    {
-      "title": "배송 평양아바이순대 수제순대국밥밀키트+수제순대200g(18,300원) - 블로그 리뷰 1개 + 스토어 리뷰 1개 ** 상품 선결제 주문해주시면 마감일 이후 리뷰 확인하여 계좌 페이백 진행됩니다 ** 캠페인미션 확인 ",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1163162",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "역삼역 으뜸삼계탕 점심 : 삼계탕 2그릇 저녁 : 삼계탕2그릇 or 찜닭(중)or 닭볶음탕 중 택1 ** 블로그리뷰 1개 + 영수증리뷰 1개 작성 필수 1일 남음 신청 31명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162723",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "배송 오징어젓 낙지젓 젓갈 낙지 어리굴젓 등 9종 오징어젓 or 갈치속젓 or 창난젓갈 or 오징어젓 중 '小' 택 1 제공 (배송비 포함 15,000원) ✅ 블로그 리뷰 1개 + 스토어 리뷰 1개 ✅ 상품 선결제 ",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1164275",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "삼성역 사조회참치 삼성점 2인 식사권 (1인 9만원 상당 제공 > 2인 18만원 상당 제공 ) ** 저녁 체험 ** 당첨 후 3일 내 예약조율 필수 미션 !! 4일 남음 신청 29명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1164141",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
-    },
-    {
-      "title": "교대역 투뿔나인 7만원 식사권 ** 방문 4~5일전 사전예약 필 4일 남음 신청 32명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1163689",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
-    },
-    {
-      "title": "클립 대구 신매동 오마이 스시뷔페 2인 무한리필 제공 (4.5~5.5만원 상당) ** 클립리뷰 1개 + 영수증리뷰 1개 작필수 1일 남음 신청 44명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162681",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "대구"
-      ]
-    },
-    {
-      "title": "시흥 정왕동 지금제철 오이도본점 방어,생새우 반반 1일 남음 신청 28명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162677",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "시흥"
-      ]
-    },
-    {
-      "title": "안양 관양동 라봄왁싱 1. 네추럴연장(6만6천원 상당) 2. 케라틴펌(5만원 상당) 3.브로우펌눈썹 (3만 5천원상당) 4.브라질리언 (6만원 상당) 중 택 1 * 상담 후 체험 진행되며 상태에 따라 진행 어려울 수",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162697",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "거제 장승포 지심도횟집 5만원 식사권 1일 남음 신청 4명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162618",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
-    },
-    {
-      "title": "릴스 평택 서정리역 금성양꼬치 5만원 식사권 ** 릴스1개+영수증리뷰1개 필수 1일 남음 신청 2명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162606",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
-    },
-    {
-      "title": "파주 목동동 살롱블롱디캣츠 10만원 이용권 (단일메뉴) 1일 남음 신청 2명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162712",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "파주"
-      ]
-    },
-    {
-      "title": "릴스 종로3가역 오로라 타로&사주 익선동 4호점 평생사주 + 타로 디테일 질문 1개 (7만원 상당) 1일 남음 신청 1명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162659",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "종로"
-      ]
-    },
-    {
-      "title": "분당 야탑역 라인 (아이라인) 아이라인 (시술 1회 진행 / 리터치시 개인부담) ** 상담 후 체험 진행 됩니다. ** 상태에 따라 체험 진행 어려울 수 있습니다 1일 남음 신청 1명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162660",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "분당"
-      ]
-    },
-    {
-      "title": "부산 온천동 동래대게 3만원 할인권 (대게 1인당 1kg 필수 주문) ** 초과금 체험단 부담 ** 행사 품목 체험 불가 ** 포장 불가 1일 남음 신청 0명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162857",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
       "regions": [
         "부산"
       ]
     },
     {
-      "title": "추자도 오동여식당 3만원 식사권 1일 남음 신청 0명 / 모집 5명",
-      "source": "미블",
+      "title": "배송형 D-5 템값에서 내 픽셀방 꾸미기 · 한정판 벚꽃 분재 (온라인 체험) 템값 무료 체험과 선정자 한정 디지털 소품 ‘벚꽃 분재’ 1개 (초대 등록 후 첫 픽셀방 저장 시 지급) 네이버 블로그 제이컴퍼니 신청 ",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162791",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3565",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-5",
       "tags": [
-        "방문/맛집"
+        "제품/배송형"
       ],
       "regions": []
     },
     {
-      "title": "전주 서신동 GYM408 헬스장 1개월 이용권 + PT 1회 ** PT는 무료이용기간 안에 소진미션!! ** 대리체험 불가 1일 남음 신청 0명 / 모집 5명",
-      "source": "미블",
+      "title": "방문형 D-29 특별한 효도선물 '인생곡 녹음' 체험단 모집 18만원 상당 · 1시간 30분 녹음 후보정을 거친 음원 네이버 블로그 +3 디와이엔테크스튜디오 신청 0 /10명 남은 자리 10",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162779",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3564",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "전주"
-      ]
-    },
-    {
-      "title": "강릉 포남동 보이스스튜디오 원포인트 보컬레슨 1인체험(30분) or 2인체험(1시간) 1일 남음 신청 0명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162769",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-29",
       "tags": [],
       "regions": []
     },
     {
-      "title": "광명역 닷센스 1. 헤어라인 2. 정수리 3. 가르마 4. 구렛나루 1~4번 중 택1 (100~200 만원 상당) ** 재료비 8만원 리뷰어 부담 발생 합니다. ** 상담 후 진행되는 캠페인 입니다. ** 시술 3회",
-      "source": "미블",
+      "title": "방문형 D-5 12시간 정성으로 끓인 보약 같은 진국 설렁탕 2그릇 체험단 2.2만원 상당 · 12시간 정성으로 끓인 진국 설렁탕 2그릇 (2인 방문 · 무료 증정) 네이버 블로그 경기 용인시 신청 6 /5명 경쟁률",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162653",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3563",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "수원 정자동 성실헤어 여성펌 ** 체험가능시간 : 화요일 / 마지막 타임 : 17:00시 이전 예약 가능합니다. ** 염색은 새치커버불가(멋내기만 가능 / 톤다운,톤업일 경우 2년동안 이력없어야합니다.) ** 20세",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162895",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-5",
       "tags": [],
       "regions": [
-        "수원"
+        "경기",
+        "용인"
       ]
     },
     {
-      "title": "잠실새내역 Hair by 우호우상 잠실새내점 1. 무코타 클리닉 2. 열펌 3. 매직 4. 염색 1~4 중 택1 ** 커트 시 추가비용 발생됩니다 ** 주말 체험불가 1일 남음 신청 17명 / 모집 5명",
-      "source": "미블",
+      "title": "배송형 D-5 온라인 바이운 2027 신년운세 체험단 모집! 5만 원 상당의 포인트 제공 5만원 상당 · [바이운] 2027 신년운세 온라인 체험단 모집 (50,000P 제공) 네이버 블로그 +1 바이운 신청 18 ",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162573",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3562",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "잠실"
-      ]
-    },
-    {
-      "title": "릴스 김해 삼정동 김범준피자 BEST칼조네라지 주류세트 34,500원 ( 잠봉칼조네 OR 매콤불고기칼조네 + 치즈오븐스파게티 , 음료 선택 맥주2 잔 OR 레드와인 2잔 ) * 릴스리뷰 1개+영수증리뷰 1개 필수포함",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1161533",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-5",
       "tags": [
-        "방문/맛집"
+        "제품/배송형"
       ],
       "regions": []
     },
     {
-      "title": "클립 김해 삼정동 김범준피자 BEST칼조네라지 주류세트 34,500원 ( 잠봉칼조네 OR 매콤불고기칼조네 + 치즈오븐스파게티 , 음료 선택 맥주2 잔 OR 레드와인 2잔 ) * 클립리뷰 1개+영수증리뷰 1개 필수포함",
-      "source": "미블",
+      "title": "기자단 D-11 성형사주 체험단 모집 성형사주 리포트 1회 + 성형궁합 1회 + 2027 뷰티 캘린더 1회 네이버 블로그 별자리책방 신청 1 /10명 남은 자리 9",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1161485",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3561",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-11",
       "tags": [
-        "방문/맛집"
+        "기자단/원고료"
       ],
       "regions": []
     },
     {
-      "title": "클립 수원 인계동 화양 구이류 5만원할인권 or 3만원식사권(요리) 중 택1 - 구이류는 2인 이상 주문 가능하며, 요리류는 2개 이상 주문 가능합니다 (식사류 제외) - 1인1메뉴 주문을 원칙으로 합니다 1일 남음",
-      "source": "미블",
+      "title": "배송형 D-4 알엑스60(AirX60) 초강력 악취제거제 500ml 체험 16,900원 상당 · 알엑스60(AirX60) 초강력 악취제거제 500ml 1개 (무료배송) 네이버 블로그 +1 서울 구로구 신청 103 /",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162603",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3560",
+      "published_at": "2026-12-26 13:25",
       "date": "2026-12-26",
-      "dday": "",
+      "dday": "D-4",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": [
+        "서울"
+      ]
+    },
+    {
+      "title": "방문형 D-10 동동가정식덮밥 맛집 체험단 2인 식사권 (최대 3만원 상당) 네이버 블로그 서울 마포구 신청 6 /10명 남은 자리 4",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3558",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-10",
       "tags": [
         "방문/맛집"
       ],
       "regions": [
-        "수원"
+        "서울"
       ]
     },
     {
-      "title": "업체 진행 강남구 개포동 포레스트레치 개포점 50분 1:1 스트레칭 1회권 / 55,000원 상당(체험권 가격 기준) 1일 남음 신청 11명 / 모집 4명",
-      "source": "미블",
+      "title": "방문형 D-26 파메스팟 판교 뷰티샵 체험단 12만원 상당 · 페이셜 스타터 케어(40분) 네이버 블로그 +2 경기 성남시 신청 4 /10명 남은 자리 6",
+      "source": "모두의체험단",
       "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162602",
-      "published_at": "2026-12-26 09:39",
+      "url": "https://modan.kr/campaigns/3557",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-26",
+      "tags": [],
+      "regions": [
+        "경기",
+        "성남"
+      ]
+    },
+    {
+      "title": "방문형 D-10 눈썹문신 반영구 체험 모집 20만원 상당 · 눈썹문신, 반영구 네이버 블로그 +1 강원 원주시 신청 2 /3명 남은 자리 1",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3556",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-10",
+      "tags": [],
+      "regions": [
+        "강원"
+      ]
+    },
+    {
+      "title": "배송형 D-2 기출 풀고 바로 질문하는 수능 국어 온라인 학습, 큐빗스터디 30일 무료 체험단 8.9만원 상당 · 큐빗스터디 수능 국어 30일 이용권 (독서, 문학, 문법 모두 포함, 온라인 계정으로 지급) 네이버 ",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3543",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-2",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "배송형 D-1 승인제 소개팅 앱 육각형 2주 체험단 (여성 신청자 전원 참여) 소개팅 앱 2주 체험 + 앱 포인트 헥스 최대 300개 네이버 블로그 +1 제이와이엠 신청 1 /10명 남은 자리 9",
+      "source": "모두의체험단",
+      "source_type": "웹 체험단",
+      "url": "https://modan.kr/campaigns/3542",
+      "published_at": "2026-12-26 13:25",
+      "date": "2026-12-26",
+      "dday": "D-1",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "[진행중] 건강한 섭취를 위해 가볍게 즐기는! 아코로얄 로얄젤리 유니카도스 5차 체험단 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224530703203?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-26 10:00",
       "date": "2026-12-26",
       "dday": "",
       "tags": [],
-      "regions": [
-        "강남"
-      ]
-    },
-    {
-      "title": "대전 도안동 솔레벤토 5만원 식사권 (사장님 추천메뉴) ** 캠페인미션 확인 후 진행 필수 ** 주말 체험불가 1일 남음 신청 38명 / 모집 5명",
-      "source": "미블",
-      "source_type": "웹 체험단",
-      "url": "https://www.mrblog.net/campaigns/1162608",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "대전"
-      ]
-    },
-    {
-      "title": "D-25 참여형 신청 24 / 10명 영화 <광야시대> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1798027307652",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-25",
-      "tags": [
-        "문화/영화"
-      ],
-      "regions": []
-    },
-    {
-      "title": "D-15 참여형 신청 32 / 5명 영화 <역분사 가족> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1797935635270",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-15",
-      "tags": [
-        "문화/영화"
-      ],
-      "regions": []
-    },
-    {
-      "title": "D-8 참여형 신청 32 / 5명 영화 <그랑프리 오브 유럽: 레이싱 대소동> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1797857234139",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-8",
-      "tags": [
-        "문화/영화"
-      ],
-      "regions": []
-    },
-    {
-      "title": "D-8 참여형 신청 41 / 5명 영화 <우리는 외계인> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1797573834984",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "D-8",
-      "tags": [
-        "문화/영화"
-      ],
-      "regions": []
-    },
-    {
-      "title": "마감임박 참여형 신청 50 / 5명 영화 <천사의 알> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1797253111010",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "문화/영화"
-      ],
-      "regions": []
-    },
-    {
-      "title": "마감임박 참여형 신청 80 / 5명 영화 <쉘부르의 우산> 기대 리뷰 10,000P 제공",
-      "source": "브리비",
-      "source_type": "웹 체험단",
-      "url": "https://brivyy.co.kr/campaign/1796877703687",
-      "published_at": "2026-12-26 09:39",
-      "date": "2026-12-26",
-      "dday": "",
-      "tags": [
-        "문화/영화"
-      ],
       "regions": []
     },
     {
@@ -3351,6 +3411,46 @@
       "regions": []
     },
     {
+      "title": "[제주 도두동] 물회&해산물 맛집 체험단 모집",
+      "source": "지니의리뷰",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/genius_marketing/224529028101?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-24 10:53",
+      "date": "2026-12-24",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "제주"
+      ]
+    },
+    {
+      "title": "[추가모집] 바이오가이아 프로덴티스 8차 <20명> 추가모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224523885405?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-24 19:30",
+      "date": "2026-12-24",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "[진행중] 서울, 송파 이색 데이트! 대한민국 커플심리 no1 마음숲 커플애착유형검사 37차 체험단 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224524157298?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-24 00:00",
+      "date": "2026-12-24",
+      "dday": "",
+      "tags": [],
+      "regions": [
+        "서울",
+        "송파"
+      ]
+    },
+    {
       "title": "(쇼핑몰) 주부들이 사랑하는 맛도리 반찬만 모아놓은 쇼핑몰 !",
       "source": "리뷰천국",
       "source_type": "네이버 블로그 RSS",
@@ -3377,28 +3477,18 @@
       "regions": []
     },
     {
-      "title": "[추가모집] 바이오가이아 프로덴티스 8차 <20명> 추가모집!",
-      "source": "웨이워즈",
+      "title": "1월[중구/종로] NEW OPEN 신상 이자카야, 중앙로역 부근! 알려줄 체험단 모집",
+      "source": "두루컴퍼니",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224523885405?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-24 19:30",
+      "url": "https://blog.naver.com/duru_company/224529220148?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-24 13:15",
       "date": "2026-12-24",
       "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "[진행중] 서울, 송파 이색 데이트! 대한민국 커플심리 no1 마음숲 커플애착유형검사 37차 체험단 모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224524157298?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-24 00:00",
-      "date": "2026-12-24",
-      "dday": "",
-      "tags": [],
+      "tags": [
+        "방문/맛집"
+      ],
       "regions": [
-        "서울",
-        "송파"
+        "종로"
       ]
     },
     {
@@ -3454,41 +3544,35 @@
       "regions": []
     },
     {
-      "title": "[제주 도두동] 물회&해산물 맛집 체험단 모집",
-      "source": "지니의리뷰",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/genius_marketing/224529028101?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-24 10:53",
-      "date": "2026-12-24",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "제주"
-      ]
-    },
-    {
-      "title": "1월[중구/종로] NEW OPEN 신상 이자카야, 중앙로역 부근! 알려줄 체험단 모집",
-      "source": "두루컴퍼니",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/duru_company/224529220148?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-24 13:15",
-      "date": "2026-12-24",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "종로"
-      ]
-    },
-    {
       "title": "[제품] 프리미엄 수제쿠키(N) 블로그 체험단 모집(~01/05)",
       "source": "밀크블로그",
       "source_type": "네이버 블로그 RSS",
       "url": "https://blog.naver.com/redman0011/224491713568?fromRss=true&trackingCode=rss",
       "published_at": "2026-12-23 08:00",
+      "date": "2026-12-23",
+      "dday": "",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "[진행중] 리마인드웨딩, 패밀리웨딩, 가족사진! CN스튜디오 패밀리&리마인드 웨딩 3차 체험단 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224524156091?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-23 00:00",
+      "date": "2026-12-23",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "(쇼핑몰) 아침을 책임져줄 상큼하고 맛있는 주스 쇼핑몰 !",
+      "source": "리뷰천국",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/reviewmarketing/224527890855?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-23 13:58",
       "date": "2026-12-23",
       "dday": "",
       "tags": [
@@ -3523,30 +3607,6 @@
       "regions": [
         "대전"
       ]
-    },
-    {
-      "title": "(쇼핑몰) 아침을 책임져줄 상큼하고 맛있는 주스 쇼핑몰 !",
-      "source": "리뷰천국",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/reviewmarketing/224527890855?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-23 13:58",
-      "date": "2026-12-23",
-      "dday": "",
-      "tags": [
-        "제품/배송형"
-      ],
-      "regions": []
-    },
-    {
-      "title": "[진행중] 리마인드웨딩, 패밀리웨딩, 가족사진! CN스튜디오 패밀리&리마인드 웨딩 3차 체험단 모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224524156091?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-23 00:00",
-      "date": "2026-12-23",
-      "dday": "",
-      "tags": [],
-      "regions": []
     },
     {
       "title": "[이벤트] 천안 호텔 체험단 모집",
@@ -3601,32 +3661,15 @@
       "regions": []
     },
     {
-      "title": "[창원] 팔.용.동에 위치한 고가 안.경 체험을 소개해주세요.",
-      "source": "블로그119체험단",
+      "title": "[진행중] 반포프로필사진, 반포증명사진, 잠원동여권사진! 아르누보스튜디오 반포역점 31차 체험단 모집!",
+      "source": "웨이워즈",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/jyplove7942/224526736752?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-22 17:03",
+      "url": "https://blog.naver.com/show2217/224504381922?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-22 00:00",
       "date": "2026-12-22",
       "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
+      "tags": [],
       "regions": []
-    },
-    {
-      "title": "[전북] 군.산에 위치한 고가 안.경 체험을 소개해주세요.",
-      "source": "블로그119체험단",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/jyplove7942/224526734852?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-22 17:01",
-      "date": "2026-12-22",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "전북"
-      ]
     },
     {
       "title": "(쇼핑몰) 내 몸을 책임지는 효소식품 쇼핑몰!",
@@ -3668,27 +3711,42 @@
       "regions": []
     },
     {
-      "title": "[진행중] 반포프로필사진, 반포증명사진, 잠원동여권사진! 아르누보스튜디오 반포역점 31차 체험단 모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224504381922?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-22 00:00",
-      "date": "2026-12-22",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "[화성] 봉.담에 위치한 고가 누진다초점렌즈 안.경 체험을 소개해주세요",
+      "title": "[창원] 팔.용.동에 위치한 고가 안.경 체험을 소개해주세요.",
       "source": "블로그119체험단",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/jyplove7942/224525358133?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-21 17:37",
-      "date": "2026-12-21",
+      "url": "https://blog.naver.com/jyplove7942/224526736752?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-22 17:03",
+      "date": "2026-12-22",
       "dday": "",
       "tags": [
         "방문/맛집"
       ],
+      "regions": []
+    },
+    {
+      "title": "[전북] 군.산에 위치한 고가 안.경 체험을 소개해주세요.",
+      "source": "블로그119체험단",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/jyplove7942/224526734852?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-22 17:01",
+      "date": "2026-12-22",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "전북"
+      ]
+    },
+    {
+      "title": "[진행중] 30년 전통 구강 밸런스를 위한 맞춤 유산균! 바이오가이아 프로덴티스 9차 체험단 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224523888978?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-21 00:00",
+      "date": "2026-12-21",
+      "dday": "",
+      "tags": [],
       "regions": []
     },
     {
@@ -3718,14 +3776,16 @@
       "regions": []
     },
     {
-      "title": "[진행중] 30년 전통 구강 밸런스를 위한 맞춤 유산균! 바이오가이아 프로덴티스 9차 체험단 모집!",
-      "source": "웨이워즈",
+      "title": "[화성] 봉.담에 위치한 고가 누진다초점렌즈 안.경 체험을 소개해주세요",
+      "source": "블로그119체험단",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224523888978?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-21 00:00",
+      "url": "https://blog.naver.com/jyplove7942/224525358133?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-21 17:37",
       "date": "2026-12-21",
       "dday": "",
-      "tags": [],
+      "tags": [
+        "방문/맛집"
+      ],
       "regions": []
     },
     {
@@ -3860,17 +3920,17 @@
       ]
     },
     {
-      "title": "[오산] 세.교에 위치한 고가 안.경 체험을 소개해 주세요",
-      "source": "블로그119체험단",
+      "title": "[진행중] 반포증명사진, 강남증명사진, 강남사진관! 아르누보스튜디오 서초점 30차 체험단 모집!",
+      "source": "웨이워즈",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/jyplove7942/224521802345?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-18 16:29",
+      "url": "https://blog.naver.com/show2217/224504380533?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-18 00:00",
       "date": "2026-12-18",
       "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": []
+      "tags": [],
+      "regions": [
+        "강남"
+      ]
     },
     {
       "title": "(쇼핑몰) 자연의 건강함을 그대로 담은 꿀 쇼핑몰 !",
@@ -3912,28 +3972,15 @@
       "regions": []
     },
     {
-      "title": "[진행중] 반포증명사진, 강남증명사진, 강남사진관! 아르누보스튜디오 서초점 30차 체험단 모집!",
-      "source": "웨이워즈",
+      "title": "[오산] 세.교에 위치한 고가 안.경 체험을 소개해 주세요",
+      "source": "블로그119체험단",
       "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224504380533?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-18 00:00",
-      "date": "2026-12-18",
-      "dday": "",
-      "tags": [],
-      "regions": [
-        "강남"
-      ]
-    },
-    {
-      "title": "[구매형] 고속 충전 케이블 (2만원 상당)",
-      "source": "올바른체험단",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/allbareunm/224521845376?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-18 17:02",
+      "url": "https://blog.naver.com/jyplove7942/224521802345?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-18 16:29",
       "date": "2026-12-18",
       "dday": "",
       "tags": [
-        "제품/배송형"
+        "방문/맛집"
       ],
       "regions": []
     },
@@ -4390,6 +4437,19 @@
       ]
     },
     {
+      "title": "[구매형] 고속 충전 케이블 (2만원 상당)",
+      "source": "올바른체험단",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/allbareunm/224521845376?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-18 17:02",
+      "date": "2026-12-18",
+      "dday": "",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
       "title": "[춘천 피부/바디관리 방문체험단모집]",
       "source": "트윙클체험단",
       "source_type": "네이버 블로그 RSS",
@@ -4634,6 +4694,28 @@
       ]
     },
     {
+      "title": "[추가모집] 간에좋은영양제! 깬다큐Q 172차 <무조건 당첨> 추가모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224520569422?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-17 18:24",
+      "date": "2026-12-17",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "[진행중] 당떨어질때 당업큐 포도당 캔디! 피곤할때 피로회복! 당업큐 45차 <무조건 당첨> 체험단 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224491746588?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-17 00:00",
+      "date": "2026-12-17",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
       "title": "(쇼핑몰) 화덕에서 구워낸 수제피자 쇼핑몰 !",
       "source": "리뷰천국",
       "source_type": "네이버 블로그 RSS",
@@ -4660,28 +4742,6 @@
       "regions": [
         "광주"
       ]
-    },
-    {
-      "title": "[추가모집] 간에좋은영양제! 깬다큐Q 172차 <무조건 당첨> 추가모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224520569422?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-17 18:24",
-      "date": "2026-12-17",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
-      "title": "[진행중] 당떨어질때 당업큐 포도당 캔디! 피곤할때 피로회복! 당업큐 45차 <무조건 당첨> 체험단 모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224491746588?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-17 00:00",
-      "date": "2026-12-17",
-      "dday": "",
-      "tags": [],
-      "regions": []
     },
     {
       "title": "[구매형] 클로버 책갈피 (1만원 상당)",
@@ -4760,17 +4820,6 @@
       "regions": []
     },
     {
-      "title": "팔자주름 콜라겐크림 더멜릭스 코어 리트프 타이트닝 크림",
-      "source": "베이비템",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/sil9285/224519754025?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-17 07:52",
-      "date": "2026-12-17",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
       "title": "원주 한옥펜션 추천 '한림 한옥펜션', 산속 힐링부터                      네이버페이 적립 예약 팁까지",
       "source": "펜션다나와",
       "source_type": "네이버 블로그 RSS",
@@ -4786,11 +4835,46 @@
       ]
     },
     {
+      "title": "팔자주름 콜라겐크림 더멜릭스 코어 리트프 타이트닝 크림",
+      "source": "베이비템",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/sil9285/224519754025?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-17 07:52",
+      "date": "2026-12-17",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
       "title": "[제품] 컴팩트하고 편리한 접이식 테이블 블로그 체험단 모집(~12/29)",
       "source": "밀크블로그",
       "source_type": "네이버 블로그 RSS",
       "url": "https://blog.naver.com/redman0011/224491709440?fromRss=true&trackingCode=rss",
       "published_at": "2026-12-16 08:00",
+      "date": "2026-12-16",
+      "dday": "",
+      "tags": [
+        "제품/배송형"
+      ],
+      "regions": []
+    },
+    {
+      "title": "[진행중] 민간자격증으로 스펙업! 5과목 수강권! 한국평생교육진흥협회 65차 <10명> 수강생 모집!",
+      "source": "웨이워즈",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/show2217/224504378896?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-16 00:00",
+      "date": "2026-12-16",
+      "dday": "",
+      "tags": [],
+      "regions": []
+    },
+    {
+      "title": "(쇼핑몰) 술을 부르는 안주의 왕, 고급 건어물 전문 쇼핑몰 !",
+      "source": "리뷰천국",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/reviewmarketing/224518793531?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-16 13:34",
       "date": "2026-12-16",
       "dday": "",
       "tags": [
@@ -4829,30 +4913,6 @@
       ]
     },
     {
-      "title": "(쇼핑몰) 술을 부르는 안주의 왕, 고급 건어물 전문 쇼핑몰 !",
-      "source": "리뷰천국",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/reviewmarketing/224518793531?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-16 13:34",
-      "date": "2026-12-16",
-      "dday": "",
-      "tags": [
-        "제품/배송형"
-      ],
-      "regions": []
-    },
-    {
-      "title": "[진행중] 민간자격증으로 스펙업! 5과목 수강권! 한국평생교육진흥협회 65차 <10명> 수강생 모집!",
-      "source": "웨이워즈",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/show2217/224504378896?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-16 00:00",
-      "date": "2026-12-16",
-      "dday": "",
-      "tags": [],
-      "regions": []
-    },
-    {
       "title": "12월[동구/율하동]제공내역UP, 대구막창맛집 알려줄 체험단 모집",
       "source": "두루컴퍼니",
       "source_type": "네이버 블로그 RSS",
@@ -4881,6 +4941,21 @@
       "regions": []
     },
     {
+      "title": "완주 천송이 풀빌라 카라반, 투명 돔 온수풀 수영장과 캠핑 감성 개별 바베큐장까지 한 번에!",
+      "source": "펜션다나와",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/pensiondanawa_/224518949775?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-16 15:22",
+      "date": "2026-12-16",
+      "dday": "",
+      "tags": [
+        "숙박/여행"
+      ],
+      "regions": [
+        "전북"
+      ]
+    },
+    {
       "title": "유아음료 베베스트 아기 푸룬 키위 주스",
       "source": "베이비템",
       "source_type": "네이버 블로그 RSS",
@@ -4907,21 +4982,6 @@
       ]
     },
     {
-      "title": "완주 천송이 풀빌라 카라반, 투명 돔 온수풀 수영장과 캠핑 감성 개별 바베큐장까지 한 번에!",
-      "source": "펜션다나와",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/pensiondanawa_/224518949775?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-16 15:22",
-      "date": "2026-12-16",
-      "dday": "",
-      "tags": [
-        "숙박/여행"
-      ],
-      "regions": [
-        "전북"
-      ]
-    },
-    {
       "title": "충주 아이와 가볼 만한 곳, 크리스마스 추천 공연 가족 뮤지컬 〈안녕? 빨강머리 앤〉",
       "source": "어스푼",
       "source_type": "네이버 블로그 RSS",
@@ -4934,21 +4994,6 @@
       ],
       "regions": [
         "충주"
-      ]
-    },
-    {
-      "title": "[광주] 화.정.동에 위치한 고가 안.경 체험을 소개해 주세요",
-      "source": "블로그119체험단",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/jyplove7942/224517773731?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-15 22:58",
-      "date": "2026-12-15",
-      "dday": "",
-      "tags": [
-        "방문/맛집"
-      ],
-      "regions": [
-        "광주"
       ]
     },
     {
@@ -4973,6 +5018,37 @@
       "tags": [],
       "regions": [
         "대구"
+      ]
+    },
+    {
+      "title": "[광주] 화.정.동에 위치한 고가 안.경 체험을 소개해 주세요",
+      "source": "블로그119체험단",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/jyplove7942/224517773731?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-15 22:58",
+      "date": "2026-12-15",
+      "dday": "",
+      "tags": [
+        "방문/맛집"
+      ],
+      "regions": [
+        "광주"
+      ]
+    },
+    {
+      "title": "[사진 기자단] 충남 천안 입시학원을 소개해주실 기자단 모집<사진,원고제공>",
+      "source": "두루컴퍼니",
+      "source_type": "네이버 블로그 RSS",
+      "url": "https://blog.naver.com/duru_company/224516666718?fromRss=true&trackingCode=rss",
+      "published_at": "2026-12-15 09:53",
+      "date": "2026-12-15",
+      "dday": "",
+      "tags": [
+        "기자단/원고료"
+      ],
+      "regions": [
+        "충남",
+        "천안"
       ]
     },
     {
@@ -5078,22 +5154,6 @@
         "제품/배송형"
       ],
       "regions": []
-    },
-    {
-      "title": "[사진 기자단] 충남 천안 입시학원을 소개해주실 기자단 모집<사진,원고제공>",
-      "source": "두루컴퍼니",
-      "source_type": "네이버 블로그 RSS",
-      "url": "https://blog.naver.com/duru_company/224516666718?fromRss=true&trackingCode=rss",
-      "published_at": "2026-12-15 09:53",
-      "date": "2026-12-15",
-      "dday": "",
-      "tags": [
-        "기자단/원고료"
-      ],
-      "regions": [
-        "충남",
-        "천안"
-      ]
     },
     {
       "title": "[횡성 피부관리 방문체험단모집]",

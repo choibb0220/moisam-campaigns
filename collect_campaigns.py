@@ -55,6 +55,13 @@ WEB_PLATFORMS = [
     ("브리비", "https://brivyy.co.kr/", r'href=["\']([^"\']*/campaign/\d+[^"\']*)["\'][^>]*>(.*?)</a>'),
 ]
 
+# 3) 1 public robots.txt-permitted web campaign platform parsed from its static HTML table (verified 2026-12-26)
+# 다나와체험단: https://event.danawa.com/robots.txt -> User-Agent: * / Allow: /
+# Only rows with status '진행중' are collected; deadline (응모기간 end) is converted into the dday field.
+DANAWA_SOURCES = [
+    ("다나와체험단", "https://event.danawa.com/experience/lists/"),
+]
+
 CLOSED_RE = re.compile(r"(\[마감\]|\(마감\)|모집\s*마감|체험단\s*발표|당첨자\s*발표|선정\s*발표|오픈\s*안내|이용\s*안내)")
 REGION_WORDS = ["서울", "인천", "부평", "송도", "청라", "경기", "수원", "성남", "분당", "일산", "고양", "파주", "용인", "양주", "동두천", "시흥", "부산", "대구", "대전", "광주", "울산", "제주", "충남", "충북", "경남", "경북", "전남", "전북", "전주", "강원", "천안", "아산", "충주", "홍대", "강남", "성수", "종로", "영등포", "송파", "잠실"]
 TAG_MAP = {
@@ -148,8 +155,74 @@ def fetch_web_platform(source_name, url, pattern, today_str, now_str):
         print(f"WARN web {source_name}: {e}")
     return out[:60]
 
+def fetch_danawa_experience(source_name, url, today_str, now_str, today):
+    req = urllib.request.Request(url, headers=UA)
+    out = []
+    seen = set()
+    try:
+        with urllib.request.urlopen(req, timeout=10, context=CTX) as resp:
+            html_txt = resp.read(400000).decode("utf-8", "ignore")
+        table_m = re.search(r"<table\b.*?</table>", html_txt, re.S | re.I)
+        table_html = table_m.group(0) if table_m else ""
+        for row in re.findall(r"<tr\b.*?</tr>", table_html, re.S | re.I):
+            cells = re.findall(r"<td\b[^>]*>(.*?)</td>", row, re.S | re.I)
+            if not cells or clean_text(cells[0]) != "진행중":
+                continue
+            a_m = re.search(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', row, re.S | re.I)
+            if not a_m:
+                continue
+            href = html_mod.unescape(a_m.group(1))
+            full_url = urllib.parse.urljoin(url, href)
+            if full_url in seen:
+                continue
+            title_m = re.search(r'\stitle=["\']([^"\']+)["\']', a_m.group(0))
+            title = clean_text(title_m.group(1) if title_m else a_m.group(2))
+            if len(title) < 6 or CLOSED_RE.search(title):
+                continue
+            title = title[:120]
+            period_txt = next(
+                (clean_text(re.sub(r"<!--.*?-->", "", c, flags=re.S)) for c in cells if "~" in c),
+                "",
+            )
+            deadline_m = re.search(
+                r"(\d{4})\.(\d{1,2})\.(\d{1,2})\s*~\s*(\d{4})\.(\d{1,2})\.(\d{1,2})",
+                period_txt,
+            )
+            dday = ""
+            if deadline_m:
+                try:
+                    deadline = datetime(
+                        int(deadline_m.group(4)), int(deadline_m.group(5)), int(deadline_m.group(6))
+                    ).date()
+                except ValueError:
+                    deadline = None
+                if deadline is not None:
+                    days = (deadline - today).days
+                    if days < 0:
+                        continue
+                    dday = "D-DAY" if days == 0 else f"D-{days}"
+            seen.add(full_url)
+            tags, regions, _ = detect_meta(title)
+            if "제품/배송형" not in tags:
+                tags.append("제품/배송형")
+            out.append({
+                "title": title,
+                "source": source_name,
+                "source_type": "웹 체험단",
+                "url": full_url,
+                "published_at": now_str,
+                "date": today_str,
+                "dday": dday,
+                "tags": tags,
+                "regions": regions,
+            })
+    except Exception as e:
+        print(f"WARN web {source_name}: {e}")
+    return out[:60]
+
 def main():
     now = datetime.now(KST)
+    today = now.date()
     today_str = now.strftime("%Y-%m-%d")
     now_str = now.strftime("%Y-%m-%d %H:%M")
     cutoff = datetime.now(timezone.utc) - timedelta(days=14)
@@ -157,6 +230,7 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as ex:
         futs = [ex.submit(fetch_blog_feed, n, bid, cutoff) for n, bid in NAVER_BLOG_FEEDS]
         futs += [ex.submit(fetch_web_platform, n, u, p, today_str, now_str) for n, u, p in WEB_PLATFORMS]
+        futs += [ex.submit(fetch_danawa_experience, n, u, today_str, now_str, today) for n, u in DANAWA_SOURCES]
         for fu in as_completed(futs):
             items.extend(fu.result())
 
@@ -174,16 +248,16 @@ def main():
 
     payload = {
         "updated_at": now.strftime("%Y-%m-%d %H:%M KST"),
-        "source_count": len(NAVER_BLOG_FEEDS) + len(WEB_PLATFORMS),
+        "source_count": len(NAVER_BLOG_FEEDS) + len(WEB_PLATFORMS) + len(DANAWA_SOURCES),
         "blog_source_count": len(NAVER_BLOG_FEEDS),
-        "web_source_count": len(WEB_PLATFORMS),
+        "web_source_count": len(WEB_PLATFORMS) + len(DANAWA_SOURCES),
         "total_items": len(dedup),
         "source_counts": dict(sorted(source_summary.items(), key=lambda kv: -kv[1])),
         "items": dedup[:600],
     }
     out_path = Path("campaigns_live.json")
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"OK: {len(dedup)} items from {payload['source_count']} sources (blog {len(NAVER_BLOG_FEEDS)} + web {len(WEB_PLATFORMS)})")
+    print(f"OK: {len(dedup)} items from {payload['source_count']} sources (blog {len(NAVER_BLOG_FEEDS)} + web {len(WEB_PLATFORMS)} + danawa {len(DANAWA_SOURCES)})")
     print("Top sources:", list(payload["source_counts"].items())[:15])
 
 if __name__ == "__main__":
