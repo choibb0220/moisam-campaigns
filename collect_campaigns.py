@@ -17,7 +17,7 @@ CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 UA = {"User-Agent": "Mozilla/5.0"}
 
-# 1) 20 active Naver blog-based campaign RSS feeds (verified 2026-12-25)
+# 1) 18 active Naver blog-based campaign RSS feeds (verified 2026-12-25; removed 2 dormant feeds on 2027-01-01)
 NAVER_BLOG_FEEDS = [
     ("올바른체험단", "allbareunm"),
     ("웨이워즈", "show2217"),
@@ -29,13 +29,11 @@ NAVER_BLOG_FEEDS = [
     ("코리아체험단", "passional90"),
     ("트윙클체험단", "cmil727"),
     ("잠자리체험단", "alljam2018"),
-    ("리우체험단", "wdo2"),
     ("블랙바나나", "black_bana"),
     ("펜션다나와", "pensiondanawa_"),
     ("지오체험단", "blogmozip"),
     ("다르다체험단", "dardamarketing"),
     ("베이비템", "sil9285"),
-    ("어스푼", "aspooncj"),
     ("리뷰의만족", "dlwornsla12345"),
     ("소녀체험단", "tiqmfh"),
     ("울산와이체험단", "velsablue"),
